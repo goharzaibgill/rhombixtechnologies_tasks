@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow — Professional To-Do Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand-group">
+            <a href="landing.html" class="brand-logo">
+                <span class="brand-mark">✓</span>
+                <span>TaskFlow</span>
+            </a>
+            <p class="brand-tag">Modern task management for focused teams</p>
+        </div>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            <a class="nav-link" href="landing.html">Back to Home</a>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="hero-panel">
+            <div>
+                <p class="eyebrow">Today’s priorities</p>
+                <h1>Organize your day with clarity</h1>
+                <p class="hero-copy">Add, edit, and manage tasks with a clean interface designed for productivity. Your task list is always just one click away.</p>
+            </div>
+            <div class="hero-badge">
+                <strong>TaskFlow</strong>
+                <span>Fast, simple, and beautifully responsive.</span>
+            </div>
+        </section>
+
+        <section class="task-card" aria-labelledby="task-panel-title">
+            <div class="task-card-header">
+                <div>
+                    <p class="section-label">Task board</p>
+                    <h2 id="task-panel-title">My Tasks</h2>
+                </div>
+                <div class="task-summary">
+                    <span id="taskCount">0</span>
+                    <small id="taskS">tasks</small>
+                </div>
+            </div>
+
+            <div class="task-input-row">
+                <label for="taskInput" class="visually-hidden">New task</label>
+                <input id="taskInput" type="text" placeholder="What needs to be done today?" autocomplete="off">
+                <button id="addBtn" class="btn-primary" type="button" aria-label="Add task">Add Task</button>
+            </div>
+
+            <div id="taskList" class="task-list"></div>
+            <div id="emptyState" class="empty-state">
+                <div class="empty-icon">📝</div>
+                <p>No tasks yet. Add your first task to begin.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>TaskFlow • A polished to-do experience for everyday productivity</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

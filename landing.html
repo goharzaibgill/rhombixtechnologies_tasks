@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Professional To-Do List & Task Management Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <span class="logo-text">TaskFlow</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#integrations" class="nav-link">Integrations</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="btn-start">Start For Free</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Free To-Do List and Task Reminder Software</h1>
+                <p class="hero-subtitle">TaskFlow is the #1 free task management software trusted by millions. Get everything in one kit! It's a professional task management with comprehensive planning, scheduling, and timetable organization.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="window.location.href='index.html'">Get Started Free</button>
+                    <button class="btn-secondary">Watch Demo</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                        <div class="mockup-dot"></div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="task-item completed">✓ Complete Project Report</div>
+                        <div class="task-item">→ Review Meeting Notes</div>
+                        <div class="task-item">→ Send Client Proposal</div>
+                        <div class="task-item">→ Team Standup</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2 class="section-title">Powerful Features</h2>
+            <p class="section-subtitle">Everything you need to stay organized and productive</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Easy Task Creation</h3>
+                    <p>Add tasks in seconds with our intuitive interface. Set priorities and organize by projects.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h3>Quick Editing</h3>
+                    <p>Modify tasks anytime. Keep your to-do list up-to-date with real-time synchronization.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💾</div>
+                    <h3>Auto-Save & Sync</h3>
+                    <p>Tasks automatically saved to cloud. Never lose your data across all devices.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Smart Reminders</h3>
+                    <p>Get notified for upcoming tasks and deadlines. Stay on top of your priorities.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Progress Tracking</h3>
+                    <p>Visualize your productivity with beautiful charts and completion statistics.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>100% Secure</h3>
+                    <p>Your data is encrypted and protected with enterprise-grade security.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="solutions-container">
+            <h2 class="section-title">Built for Everyone</h2>
+            <p class="section-subtitle">Whether you're a student, professional, or team</p>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">👨‍💼</div>
+                    <h3>Professionals</h3>
+                    <p>Manage projects, deadlines, and team collaboration all in one place.</p>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">👥</div>
+                    <h3>Teams</h3>
+                    <p>Collaborate seamlessly with your team members in real-time.</p>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">🎓</div>
+                    <h3>Students</h3>
+                    <p>Organize assignments, study schedules, and projects effortlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integrations Section -->
+    <section class="integrations" id="integrations">
+        <div class="integrations-container">
+            <h2 class="section-title">Works With Your Tools</h2>
+            <p class="section-subtitle">Seamless integration with your favorite applications</p>
+            
+            <div class="integrations-grid">
+                <div class="integration-item">
+                    <div class="integration-logo">📧</div>
+                    <span>Gmail</span>
+                </div>
+                <div class="integration-item">
+                    <div class="integration-logo">📅</div>
+                    <span>Google Calendar</span>
+                </div>
+                <div class="integration-item">
+                    <div class="integration-logo">💬</div>
+                    <span>Slack</span>
+                </div>
+                <div class="integration-item">
+                    <div class="integration-logo">🔗</div>
+                    <span>Zapier</span>
+                </div>
+                <div class="integration-item">
+                    <div class="integration-logo">🌐</div>
+                    <span>Webhook</span>
+                </div>
+                <div class="integration-item">
+                    <div class="integration-logo">⚙️</div>
+                    <span>API</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">Choose the plan that fits your needs</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price"><span class="currency">$</span>0<span class="period">/mo</span></div>
+                    <p class="price-desc">Perfect to get started</p>
+                    <ul class="features-list">
+                        <li>✓ Up to 50 tasks</li>
+                        <li>✓ Basic reminders</li>
+                        <li>✓ Local storage</li>
+                        <li>✗ Cloud sync</li>
+                        <li>✗ Team collaboration</li>
+                    </ul>
+                    <button class="btn-price-free">Start Free</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price"><span class="currency">$</span>9<span class="period">/mo</span></div>
+                    <p class="price-desc">For power users</p>
+                    <ul class="features-list">
+                        <li>✓ Unlimited tasks</li>
+                        <li>✓ Smart reminders</li>
+                        <li>✓ Cloud sync</li>
+                        <li>✓ Multi-device sync</li>
+                        <li>✗ Team collaboration</li>
+                    </ul>
+                    <button class="btn-price-pro">Upgrade to Pro</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Team</h3>
+                    <div class="price"><span class="currency">$</span>29<span class="period">/mo</span></div>
+                    <p class="price-desc">For teams & organizations</p>
+                    <ul class="features-list">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Team collaboration</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Admin controls</li>
+                    </ul>
+                    <button class="btn-price-team">Start Team Trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <h2>Ready to boost your productivity?</h2>
+            <p>Join millions of users managing their tasks with TaskFlow</p>
+            <button class="btn-cta" onclick="window.location.href='index.html'">Start For Free Today</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>TaskFlow</h4>
+                <p>The modern task management solution for everyone.</p>
+            </div>
+            <div class="footer-section">
+                <h5>Product</h5>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Security</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Legal</h5>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TaskFlow. All rights reserved. | Made with ❤️ by Rhombix Technologies</p>
+        </div>
+    </footer>
+
+    <script src="landing.js"></script>
+    <script>
+        // Initialize theme on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('taskflow-theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            updateThemeButton();
+        });
+
+        document.getElementById('themeToggle').addEventListener('click', function() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('taskflow-theme', newTheme);
+            updateThemeButton();
+        });
+
+        function updateThemeButton() {
+            const theme = document.documentElement.getAttribute('data-theme');
+            const btn = document.getElementById('themeToggle');
+            btn.innerHTML = theme === 'dark' ? '<span class="theme-icon">☀️</span>' : '<span class="theme-icon">🌙</span>';
+        }
+    </script>
+</body>
+</html>
